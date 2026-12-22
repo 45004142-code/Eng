@@ -39,9 +39,13 @@ def enrich_plot(plot):
         multi_label=True
     )
 
+    # Week 3 Select the top 3 genres
+    top_genres = result["labels"][:3]
+    top_scores = result["scores"][:3]
+
     return {
-        "predicted_genres": result["labels"],
-        "genre_scores": result["scores"]
+        "predicted_genres": top_genres,
+        "genre_scores": top_scores
     }
 
 # 3. Run the pipeline over a sample
@@ -79,19 +83,13 @@ def main():
         if (index + 1) % 10 == 0:
             print(f"Processed {index + 1}/{sample_size} movies")
 
-    test_plot = df.loc[
-    df["Title"] == "Men in Black 3", "Plot"
-].iloc[0]
-
-original_labels = candidate_labels.copy()
-
     # 4. Save the results as CSV
     os.makedirs("results", exist_ok=True)
 
     df = pd.DataFrame(results)
 
     df.to_csv(
-        "results/enriched_movies.csv",
+        "results/enriched_movies_v2.csv",
         index=False
     )
 

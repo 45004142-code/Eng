@@ -1,0 +1,101 @@
+doc_id,title,pipeline_prediction,llm_prediction,agree
+0,The Wild Westerners,"['crime', 'drama', 'thriller']","['crime', 'western']",True
+1,The Spiral Staircase,"['crime', 'fantasy', 'horror']","['horror', 'mystery']",True
+2,Leathernecking,"['action', 'comedy', 'crime']","['adventure', 'romance']",False
+3,Phillauri,"['comedy', 'horror', 'science fiction']","['drama', 'romance']",False
+4,Phobia,"['drama', 'horror', 'thriller']",['horror'],True
+5,Outland,"['crime', 'horror', 'science fiction']","['science fiction', 'thriller']",True
+6,Night Train for Inverness,"['crime', 'drama', 'thriller']","['drama', 'thriller']",True
+7,Iron Man,"['fantasy', 'musical', 'western']","['action', 'adventure', 'science fiction']",False
+8,Vishwaroop,"['fantasy', 'musical', 'science fiction']","['action', 'drama', 'thriller']",False
+9,Bring on the Girls,"['adventure', 'crime', 'thriller']","['comedy', 'romance']",False
+10,Gone with the West,"['adventure', 'crime', 'thriller']","['crime', 'western']",True
+11,Happy New Year,"['comedy', 'fantasy', 'musical']","['action', 'crime']",False
+12,Screaming Eagles,"['fantasy', 'musical', 'western']","['mystery', 'war']",False
+13,When Strangers Appear,"['action', 'drama', 'thriller']","['drama', 'thriller']",True
+14,The Major and the Minor,"['comedy', 'fantasy', 'science fiction']","['adventure', 'romance']",False
+15,Charade,"['crime', 'drama', 'thriller']","['drama', 'romance']",True
+16,Uchū Senkan Yamato 2199: Hoshi-Meguru Hakobune,"['drama', 'horror', 'science fiction']","['science fiction', 'war']",True
+17,Suicide Fleet,"['comedy', 'crime', 'fantasy']","['drama', 'romance']",False
+18,A Holy Terror,"['adventure', 'drama', 'thriller']","['drama', 'western']",True
+19,No Time for Love,"['fantasy', 'science fiction', 'thriller']","['drama', 'romance']",False
+20,There's Always a Thursday,"['action', 'adventure', 'comedy']",['comedy'],True
+21,Poor Cow,"['crime', 'horror', 'thriller']","['drama', 'romance']",False
+22,Miracle on 34th Street,"['musical', 'science fiction', 'western']","['comedy', 'drama']",False
+23,Chicago Syndicate,"['action', 'horror', 'thriller']","['crime', 'thriller']",True
+24,Second Wife,"['comedy', 'horror', 'thriller']","['drama', 'romance']",False
+25,The Greatest Game Ever Played,"['comedy', 'horror', 'science fiction']",['unknown'],False
+26,The Lady Vanishes,"['fantasy', 'musical', 'science fiction']","['adventure', 'romance']",False
+27,Kuch Kuch Hota Hai,"['romance', 'science fiction', 'thriller']","['drama', 'romance']",True
+28,A Funny Thing Happened on the Way to the Forum,"['action', 'comedy', 'fantasy']","['comedy', 'romance']",True
+29,Khoon Aur Paani,"['action', 'adventure', 'crime']","['crime', 'mystery']",True
+30, The Tailor of Panama,"['crime', 'fantasy', 'thriller']","['crime', 'drama']",True
+31,The Boy Inside,"['action', 'drama', 'horror']","['drama', 'romance']",True
+32,The Wind Cannot Read,"['adventure', 'drama', 'war']","['drama', 'romance']",True
+33,Other Angels,"['adventure', 'drama', 'thriller']","['drama', 'romance']",True
+34,Yankee Buccaneer,"['fantasy', 'science fiction', 'thriller']","['adventure', 'romance']",False
+35,Mesmer,"['action', 'adventure', 'drama']","['drama', 'romance']",True
+36,Hanna,"['crime', 'fantasy', 'science fiction']","['drama', 'thriller']",False
+37,Once in a Blue Moon,"['adventure', 'horror', 'thriller']","['drama', 'mystery']",False
+38,The Grim Game,"['action', 'adventure', 'drama']","['action', 'adventure']",True
+39,Bharathan Effect,"['action', 'science fiction', 'thriller']","['adventure', 'science fiction']",True
+40,A Song Is Born,"['action', 'comedy', 'drama']","['musical', 'romance']",False
+41,Men in Black 3,"['fantasy', 'science fiction', 'western']","['comedy', 'science fiction']",True
+42,Madman,"['action', 'crime', 'horror']","['horror', 'mystery']",True
+43,Corpse Party,"['fantasy', 'horror', 'science fiction']","['drama', 'horror']",True
+44,Bandhan,"['horror', 'mystery', 'thriller']","['crime', 'mystery']",True
+45,Requiem for a Handsome Bastard (Requiem pour un beau sans-coeur),"['crime', 'drama', 'thriller']","['crime', 'thriller']",True
+46,We Bought a Zoo,"['musical', 'science fiction', 'western']","['drama', 'romance']",False
+47,Footsteps in the Fog,"['action', 'crime', 'horror']","['comedy', 'drama']",False
+48,Arya 2 ( ആര്യ2 ),"['drama', 'horror', 'thriller']","['drama', 'romance']",True
+49,Jhumroo,"['comedy', 'drama', 'romance']",['romance'],True
+50,A Bell for Adano,"['action', 'adventure', 'war']","['drama', 'war']",True
+51,I Walked with a Zombie,"['animation', 'musical', 'romance']","['drama', 'horror']",False
+52,Chitram Bhalare Vichitram,"['action', 'comedy', 'thriller']","['comedy', 'romance']",True
+53,Busy Buddies,"['adventure', 'comedy', 'drama']",['comedy'],True
+54,Peranmai,"['fantasy', 'musical', 'western']","['action', 'romance']",False
+55,Killadi Mappillai,"['action', 'drama', 'thriller']","['comedy', 'romance']",False
+56,Humshakal,"['comedy', 'romance', 'science fiction']","['drama', 'romance']",True
+57,Lady and the Tramp,"['fantasy', 'musical', 'science fiction']","['comedy', 'romance']",False
+58,The Pirates! In an Adventure with Scientists!,"['fantasy', 'horror', 'western']","['adventure', 'comedy']",False
+59,Freedom Writers,"['action', 'drama', 'horror']","['drama', 'mystery']",True
+60,Eight Girls in a Boat,"['comedy', 'drama', 'thriller']","['drama', 'romance']",True
+61,Main Aurr Mrs Khanna,"['fantasy', 'horror', 'western']","['mystery', 'romance']",False
+62,Mask of Murder,"['crime', 'drama', 'horror']","['horror', 'thriller']",True
+63,The 6th Day,"['fantasy', 'musical', 'western']","['drama', 'science fiction']",False
+64,Colorado Territory,"['fantasy', 'science fiction', 'western']","['crime', 'western']",True
+65,Mayavathi,"['adventure', 'fantasy', 'romance']",['romance'],True
+66,Kirathakudu,"['fantasy', 'horror', 'thriller']","['crime', 'drama']",False
+67,Dr. Kildare's Wedding Day,"['action', 'fantasy', 'science fiction']","['drama', 'romance']",False
+68,Hope Springs,"['fantasy', 'science fiction', 'western']","['comedy', 'romance']",False
+69,Reign of Assassins,"['fantasy', 'musical', 'western']","['mystery', 'romance']",False
+70,A Man of No Importance,"['action', 'comedy', 'drama']","['drama', 'romance']",True
+71,The Rebel Set,"['crime', 'horror', 'thriller']","['crime', 'thriller']",True
+72,Rock All Night,"['crime', 'drama', 'thriller']","['crime', 'thriller']",True
+73,Connie and Carla,"['comedy', 'drama', 'horror']","['comedy', 'musical']",True
+74,Merupu Kalalu,"['action', 'drama', 'thriller']","['drama', 'romance']",True
+75,Mankatha,"['fantasy', 'science fiction', 'thriller']","['crime', 'mystery']",False
+76,Chicago Calling,"['horror', 'science fiction', 'thriller']","['drama', 'mystery']",False
+77,Palaver,"['action', 'drama', 'war']","['drama', 'war']",True
+78,Zakhmi Sher,"['crime', 'horror', 'thriller']","['crime', 'drama']",True
+79,They Made Me a Criminal,"['comedy', 'fantasy', 'horror']","['crime', 'drama']",False
+80,Palooka,"['action', 'crime', 'drama']","['comedy', 'drama']",True
+81,End of the Road,"['comedy', 'drama', 'thriller']","['drama', 'romance']",True
+82,West 11,"['crime', 'drama', 'thriller']","['crime', 'drama']",True
+83,Valiya Chirakulla Pakshikal,"['crime', 'drama', 'horror']",['unknown'],False
+84,Be There or Be Square,"['comedy', 'fantasy', 'western']","['comedy', 'romance']",True
+85,How Green Was My Valley,"['fantasy', 'musical', 'science fiction']","['drama', 'romance']",False
+86,Polladhavan,"['drama', 'science fiction', 'thriller']","['crime', 'drama']",True
+87,Robbery,"['crime', 'drama', 'thriller']","['crime', 'thriller']",True
+88,Vennello Hai Hai,"['comedy', 'drama', 'thriller']","['comedy', 'romance']",True
+89,Strangers in the Night,"['fantasy', 'science fiction', 'western']","['drama', 'romance']",False
+90,Yerra Mandaram,"['comedy', 'horror', 'thriller']","['crime', 'mystery']",False
+91,For the Moment,"['action', 'drama', 'war']","['drama', 'romance']",True
+92,Superman III,"['fantasy', 'musical', 'western']","['action', 'comedy', 'crime']",False
+93,The Steel Claw,"['action', 'adventure', 'drama']","['action', 'adventure']",True
+94,Loving Vincent,"['fantasy', 'horror', 'science fiction']","['drama', 'mystery']",False
+95,Vallinam,"['drama', 'horror', 'thriller']","['comedy', 'drama']",True
+96,Cheech & Chong's Animated Movie,"['adventure', 'animation', 'war']","['comedy', 'science fiction']",False
+97,Nagarvalam,"['drama', 'romance', 'thriller']","['romance', 'thriller']",True
+98,Veerappu,"['crime', 'drama', 'thriller']","['comedy', 'drama']",True
+99,Encore,"['comedy', 'drama', 'horror']","['comedy', 'romance']",True

@@ -80,3 +80,13 @@ During Week 1, I set up my GitHub repository, prepared the Wikipedia Movie Plots
 
 ## Week 2 Progress
 During Week 2, I tested a sentiment analysis pipeline using DistilBERT and implemented a zero-shot classification pipeline to enrich the movie plot corpus with genre predictions. One interesting finding was that the model correctly identified "crime" and "drama" for `Requiem for a Handsome Bastard`, but failed to identify animation as the genre of `Lady and the Tramp`. One issue I encountered was the large number of inconsistent genre labels in the original dataset. It contained 2,038 unique genre labels, including variations such as "sci-fi" and "science fiction", as well as combinations of multiple genres. This made it difficult to use the original labels directly as candidate labels for zero-shot classification and to compare the model's predictions with the original metadata.
+
+## Week 3
+
+### How the LLM enrichment works
+The LLM enrichment uses the `qwen2.5:1.5b` model locally through Ollama to classify movie plots into one to three genres. The current prompt version is **Prompt V2**, which includes worked examples to improve classification. The model runs with a temperature of `0.0` to ensure deterministic outputs. On a sample of `100` documents, Prompt V2 achieved an agreement rate of `58%` with the zero-shot pipeline, compared to `55%` with Prompt V1.
+
+---
+
+## Week 3 Progress
+This week, I implemented an LLM-based genre classification function using `qwen2.5:1.5b` through Ollama and compared its predictions with the zero-shot pipeline on `100` movie plots. I also improved the prompt by adding worked examples in **Prompt V2**. The agreement rate increased from `55%` with Prompt V1 to `58%` with Prompt V2. One roadblock was that the model sometimes returned an empty genre list, which failed the output validation and required retries. The results showed that worked examples could correct some targeted errors, but their overall impact remained limited.
